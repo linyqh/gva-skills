@@ -1,0 +1,4 @@
+interface:
+  display_name: "GVA Material Video Clips"
+  short_description: "Upload, search, and clip GVA material videos"
+  default_prompt: "Use $gva-material-video-clips to upload a video, run semantic material search, and crop the best matching clip."
